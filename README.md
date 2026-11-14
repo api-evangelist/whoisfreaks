@@ -74,7 +74,7 @@ Everything profiled for WhoisFreaks is published on APIs.io rather than in this 
 
 ### APIs (23)
 
-- [WhoisFreaks MCP Server](https://apis.io/apis/whoisfreaks/whoisfreaks-mcp-server/) — Official open-source Model Context Protocol server (Java) exposing 14 WhoisFreaks domain-intelligence tools to MCP-compatible AI clients. Distributed as…
+- [WhoisFreaks MCP Server](https://apis.io/apis/whoisfreaks/mcp-server/) — Official open-source Model Context Protocol server (Java) exposing 14 WhoisFreaks domain-intelligence tools to MCP-compatible AI clients. Distributed as…
 - [WhoisFreaks Account API](https://apis.io/apis/whoisfreaks/whoisfreaks-account-api/) — Account, API key, and usage utilities
 - [WhoisFreaks ASN WHOIS API](https://apis.io/apis/whoisfreaks/whoisfreaks-asn-whois-api/) — Autonomous System Number WHOIS
 - [WhoisFreaks Databases - ASN WHOIS API](https://apis.io/apis/whoisfreaks/whoisfreaks-databases-asn-whois-api/) — ASN WHOIS database snapshots
@@ -114,6 +114,45 @@ Model Context Protocol servers that expose the API to agents.
 
 - [whoisfreaks](https://apis.io/servers/whoisfreaks/whoisfreaks/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [WhoisFreaks Agentic Access](https://apis.io/agentic-access/whoisfreaks/whoisfreaks-agentic-access/)
+
+#### JSON Schema (22)
+
+The data models the API reads and writes.
+
+- [AccountUsageResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-account-usage-response/)
+- [AsnWhoisResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-asn-whois-response/)
+- [BulkDnsResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-bulk-dns-response/)
+- [BulkDomainAvailabilityRequest](https://apis.io/schemas/whoisfreaks/whoisfreaks-bulk-domain-availability-request/)
+- [BulkDomainAvailabilityResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-bulk-domain-availability-response/)
+- [BulkWhoisResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-bulk-whois-response/)
+- [DatabaseFileStatus](https://apis.io/schemas/whoisfreaks/whoisfreaks-database-file-status/)
+- [DnsResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-dns-response/)
+- [DomainAvailabilityResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-domain-availability-response/)
+- [DomainReputationResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-domain-reputation-response/)
+- [GeolocationResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-geolocation-response/)
+- [HistoricalDnsResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-historical-dns-response/)
+- [IpReputationResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-ip-reputation-response/)
+- [IpWhoisResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-ip-whois-response/)
+- [ReverseDnsResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-reverse-dns-response/)
+- [ReverseWhoisResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-reverse-whois-response/)
+- [SnapshotStatus](https://apis.io/schemas/whoisfreaks/whoisfreaks-snapshot-status/)
+- [SslResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-ssl-response/)
+- [SubdomainsResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-subdomains-response/)
+- [TyposquattingResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-typosquatting-response/)
+- [WhoisHistoricalResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-whois-historical-response/)
+- [WhoisResponse](https://apis.io/schemas/whoisfreaks/whoisfreaks-whois-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Whoisfreaks Context](https://apis.io/jsonld/whoisfreaks/whoisfreaks-context/)
+
 #### Collections (22)
 
 Postman and Open Collection request collections.
@@ -145,48 +184,61 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Whoisfreaks Account Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-account-api-phrasing-overlay/)
-- [Whoisfreaks Asn Whois Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-asn-whois-api-phrasing-overlay/)
-- [Whoisfreaks Databases Asn Whois Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-asn-whois-api-phrasing-overlay/)
-- [Whoisfreaks Databases Dns Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-dns-api-phrasing-overlay/)
-- [Whoisfreaks Databases Expiring Dropped Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-expiring-dropped-api-phrasing-overlay/)
-- [Whoisfreaks Databases Ip Geolocation Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-ip-geolocation-api-phrasing-overlay/)
-- [Whoisfreaks Databases Ip Security Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-ip-security-api-phrasing-overlay/)
-- [Whoisfreaks Databases Ip Whois Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-ip-whois-api-phrasing-overlay/)
-- [Whoisfreaks Databases Newly Registered Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-newly-registered-api-phrasing-overlay/)
-- [Whoisfreaks Databases Subdomains Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-subdomains-api-phrasing-overlay/)
-- [Whoisfreaks Databases Threat Feed Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-threat-feed-api-phrasing-overlay/)
-- [Whoisfreaks Databases Whois Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-whois-api-phrasing-overlay/)
-- [Whoisfreaks Dns Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-dns-api-phrasing-overlay/)
-- [Whoisfreaks Domain Availability Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-domain-availability-api-phrasing-overlay/)
-- [Whoisfreaks Domain Reputation Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-domain-reputation-api-phrasing-overlay/)
-- [Whoisfreaks Geolocation Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-geolocation-api-phrasing-overlay/)
-- [Whoisfreaks Ip Reputation Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-ip-reputation-api-phrasing-overlay/)
-- [Whoisfreaks Ip Whois Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-ip-whois-api-phrasing-overlay/)
-- [Whoisfreaks Openapi Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-openapi-overlay/)
-- [Whoisfreaks Ssl Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-ssl-api-phrasing-overlay/)
-- [Whoisfreaks Subdomains Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-subdomains-api-phrasing-overlay/)
-- [Whoisfreaks Typosquatting Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-typosquatting-api-phrasing-overlay/)
-- [Whoisfreaks Whois Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-whois-api-phrasing-overlay/)
+- [WhoisFreaks Account Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-account-api-phrasing-overlay/)
+- [WhoisFreaks Asn Whois Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-asn-whois-api-phrasing-overlay/)
+- [WhoisFreaks Databases Asn Whois Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-asn-whois-api-phrasing-overlay/)
+- [WhoisFreaks Databases Dns Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-dns-api-phrasing-overlay/)
+- [WhoisFreaks Databases Expiring Dropped Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-expiring-dropped-api-phrasing-overlay/)
+- [WhoisFreaks Databases Ip Geolocation Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-ip-geolocation-api-phrasing-overlay/)
+- [WhoisFreaks Databases Ip Security Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-ip-security-api-phrasing-overlay/)
+- [WhoisFreaks Databases Ip Whois Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-ip-whois-api-phrasing-overlay/)
+- [WhoisFreaks Databases Newly Registered Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-newly-registered-api-phrasing-overlay/)
+- [WhoisFreaks Databases Subdomains Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-subdomains-api-phrasing-overlay/)
+- [WhoisFreaks Databases Threat Feed Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-threat-feed-api-phrasing-overlay/)
+- [WhoisFreaks Databases Whois Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-databases-whois-api-phrasing-overlay/)
+- [WhoisFreaks Dns Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-dns-api-phrasing-overlay/)
+- [WhoisFreaks Domain Availability Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-domain-availability-api-phrasing-overlay/)
+- [WhoisFreaks Domain Reputation Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-domain-reputation-api-phrasing-overlay/)
+- [WhoisFreaks Geolocation Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-geolocation-api-phrasing-overlay/)
+- [WhoisFreaks Ip Reputation Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-ip-reputation-api-phrasing-overlay/)
+- [WhoisFreaks Ip Whois Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-ip-whois-api-phrasing-overlay/)
+- [WhoisFreaks Openapi Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-openapi-overlay/)
+- [WhoisFreaks Ssl Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-ssl-api-phrasing-overlay/)
+- [WhoisFreaks Subdomains Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-subdomains-api-phrasing-overlay/)
+- [WhoisFreaks Typosquatting Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-typosquatting-api-phrasing-overlay/)
+- [WhoisFreaks Whois Api Phrasing Overlay](https://apis.io/overlays/whoisfreaks/whoisfreaks-whois-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [WhoisFreaks API Rules](https://apis.io/rules/whoisfreaks/whoisfreaks-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Whoisfreaks Authentication](https://apis.io/security/whoisfreaks/whoisfreaks-authentication/)
-- [Whoisfreaks Domain Security](https://apis.io/security/whoisfreaks/whoisfreaks-domain-security/)
+- [WhoisFreaks Authentication](https://apis.io/security/whoisfreaks/whoisfreaks-authentication/)
+- [WhoisFreaks Domain Security](https://apis.io/security/whoisfreaks/whoisfreaks-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Whoisfreaks Plans](https://apis.io/plans/whoisfreaks/whoisfreaks-plans/)
+- [WhoisFreaks Plans](https://apis.io/plans/whoisfreaks/whoisfreaks-plans/)
+- [WhoisFreaks Price Estimates](https://apis.io/plans/whoisfreaks/whoisfreaks-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Whoisfreaks Rate Limits](https://apis.io/rate-limits/whoisfreaks/whoisfreaks-rate-limits/)
+- [WhoisFreaks Rate Limits](https://apis.io/rate-limits/whoisfreaks/whoisfreaks-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [WhoisFreaks Finops](https://apis.io/finops/whoisfreaks/whoisfreaks-finops/)
 
 ## Where to find this API
 
